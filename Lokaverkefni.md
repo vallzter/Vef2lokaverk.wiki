@@ -1,0 +1,1 @@
+Við Valgeir Ingi og Kári erum að vinna að búa til síðu sem ætti að hjálpa fólki að byrja að æfa líkamsrækt eða einhverskonar hreyfingu. Það verða æfingamyndbönd og lýsingar á þeim og matarprógröm til að hjálpa fólki að bæta mataræðið. Það verða uppskriftir og jafnvel myndbönd um uppskriftir. Við stefnum á það að ég sé um æfingargarnar og Kári sér um matarpartinn.
